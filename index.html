@@ -288,40 +288,9 @@ let finished = false;
 
 // YES BUTTON
 
-yes.addEventListener("click", () => {
-
+yesButton.addEventListener("click", () => {
     if (finished) return;
-
-    yesStep++;
-
-    if (yesStep === 1) {
-
-        question.textContent = "Are you sure?";
-
-        yes.textContent = "Yes, sure";
-
-        status.textContent = "Just checking.";
-
-    }
-
-    else if (yesStep === 2) {
-
-        question.textContent =
-            "Pretty sure? Super duper sure?";
-
-        yes.textContent = "SUPER DUPER SURE";
-
-        status.textContent =
-            "Okay, this is your final answer...";
-
-    }
-
-    else if (yesStep === 3) {
-
-        finishInvitation("yes");
-
-    }
-
+    finishInvitation("yes");
 });
 
 
